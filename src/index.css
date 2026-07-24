@@ -1,0 +1,10 @@
+/* Minimal neutral base — we're keeping styling light for now. */
+:root {
+  color-scheme: light dark;
+  font: 16px/1.5 system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 1rem;
+}
